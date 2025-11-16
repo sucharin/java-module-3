@@ -1,0 +1,1 @@
+Focuses on higher-level Java concepts that help build real-world, application-oriented programs. This module moves beyond basic OOP and introduces exception handling, file operations, interfaces, abstract classes, and more structured program design.
